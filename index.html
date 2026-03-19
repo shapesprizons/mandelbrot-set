@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mandelbrot Set Explorer</title>
+    <style>
+        /* Basic styling to make it look polished */
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+            background: #1e1e1e;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #00d2ff;
+        }
+
+        iframe {
+            border: 2px solid #333;
+            border-radius: 8px;
+            max-width: 100%;
+        }
+
+        .controls-note {
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mandelbrot Set</h1>
+        
+        <iframe 
+            src="https://turbowarp.org/1292948275/embed?fps=250&turbo&hqpen" 
+            width="482" 
+            height="412" 
+            allowtransparency="true" 
+            frameborder="0" 
+            scrolling="no" 
+            allowfullscreen 
+            style="color-scheme: auto">
+        </iframe>
+
+        <div class="controls-note">
+            <p>Use your mouse or keyboard controls as defined in your TurboWarp project.</p>
+        </div>
+    </div>
+
+</body>
+</html>
